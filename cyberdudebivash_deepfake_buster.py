@@ -8,7 +8,7 @@ Company:     CYBERDUDEBIVASH PVT LTD
 Location:    Bhubaneswar, Odisha, India
 Email:       bivash@cyberdudebivash.com
 Website:     https://cyberdudebivash.com
-GitHub:      https://github.com/cyberdudebivash
+GitHub:      https://github.com/cyberdudebivash/CYBERDUDEBIVASH-DEEPFAKE-BUSTER
 
 Copyright (c) 2026 CYBERDUDEBIVASH PVT LTD. All rights reserved.
 Ownership:   This script and all derivatives are the exclusive intellectual property of CYBERDUDEBIVASH PVT LTD.
@@ -41,7 +41,7 @@ import logging
 import sys
 
 # ──────────────────────────────────────────────────────────────────────────────
-# LOGGING – CYBERDUDEBIVASH FORENSIC-GRADE
+# CYBERDUDEBIVASH FORENSIC-GRADE LOGGING
 # ──────────────────────────────────────────────────────────────────────────────
 
 logging.basicConfig(
@@ -54,12 +54,12 @@ logger = logging.getLogger('CYBERDUDEBIVASH_DEEPFAKE_BUSTER')
 logger.info("CYBERDUDEBIVASH Deepfake Buster v1.0 – Beast Awakens")
 
 # ──────────────────────────────────────────────────────────────────────────────
-# LIVENESS DETECTION ENGINE
+# LIVENESS DETECTION ENGINE – CYBERDUDEBIVASH CORE
 # ──────────────────────────────────────────────────────────────────────────────
 
 class CyberDudeBivashDeepfakeBuster:
     def __init__(self):
-        logger.info("Initializing CYBERDUDEBIVASH Deepfake Buster Engine")
+        logger.info("Initializing CYBERDUDEBIVASH Deepfake Buster Engine – Authority Activated")
         self.face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
         self.eye_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_eye.xml')
 
@@ -114,7 +114,7 @@ class CyberDudeBivashDeepfakeBuster:
 
             is_blink, annotated = self.detect_blink(frame)
 
-            # Display live feed with instructions
+            # Display live feed with CYBERDUDEBIVASH branding & instructions
             cv2.putText(annotated, "CYBERDUDEBIVASH DEEPFAKE BUSTER v1.0", (10, 60),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 255), 2)
             cv2.putText(annotated, "Blink 3 times to prove liveness", (10, 90),
