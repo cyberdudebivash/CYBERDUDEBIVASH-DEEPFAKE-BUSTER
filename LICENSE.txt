@@ -1,0 +1,26 @@
+
+
+CYBERDUDEBIVASH PROPRIETARY LICENSE – DEEPFAKE BUSTER v1.0
+Copyright (c) 2026 CYBERDUDEBIVASH PVT LTD – Bivash Kumar Nayak
+All Rights Reserved. Bhubaneswar, Odisha, India.
+This software ("Software") is the exclusive intellectual property of CYBERDUDEBIVASH PVT LTD.
+Permitted Use
+
+Non-commercial personal, educational, or research use only.
+Any distribution, sharing, or public use must retain full visible attribution in all copies, documentation, UI, or README:
+"Powered by CYBERDUDEBIVASH Deepfake Buster v1.0 – https://cyberdudebivash.com"
+Include the full copyright notice, author credit (Bivash Kumar Nayak), and this license text.
+
+Restrictions
+
+No commercial use, resale, licensing, monetization, or integration into commercial products without prior written permission from Bivash Kumar Nayak (bivash@cyberdudebivash.com).
+No modification, reverse engineering, decompilation, or creation of derivative works without written consent.
+No removal or alteration of the CYBERDUDEBIVASH branding, author credits, contact information, or this license.
+No use in malicious, fraudulent, illegal, or harmful activities.
+
+Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+For licensing inquiries, enterprise versions, custom builds, or collaboration:
+Email: bivash@cyberdudebivash.com
+Website: https://cyberdudebivash.com
+CYBERDUDEBIVASH – Evolve or Extinct.
